@@ -1,0 +1,39 @@
+name: bonus4
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # ✅ THÊM MỚI: Firebase
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.2
+  firebase_database: ^11.3.4
+  cloud_firestore: ^5.6.6
+#  firebase_storage: ^12.4.4
+  firebase_messaging: ^15.2.4
+
+  # ✅ THÊM MỚI: Local notifications (hiển thị FCM khi app foreground)
+  flutter_local_notifications: ^18.0.1
+
+  # ✅ THÊM MỚI: Chọn ảnh avatar
+  image_picker: ^1.1.2
+
+  # ✅ THÊM MỚI: Hiển thị ảnh từ URL có cache
+#  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

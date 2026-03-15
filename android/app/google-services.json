@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650565666436",
+    "project_id": "bonus4-5c68e",
+    "storage_bucket": "bonus4-5c68e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650565666436:android:d23cbd0ea8f60e506ee4d1",
+        "android_client_info": {
+          "package_name": "com.example.bonus4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJbg9MVezTXBhfHbbkP3fLb0lK_zFg02o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
